@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book an Appointment | Vida Beauty Brow Altamonte Springs</title>
+  <meta name="description" data-meta="description" content="Reserve eyebrow shaping, lamination, lash, skincare, and permanent makeup services at Vida Beauty Brow in Altamonte Springs.">
+  <link rel="canonical" data-meta="canonical" href="https://www.vidabeautybrow.com/order">
+  <link rel="preload" href="styles/main.css" as="style">
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/order.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Work+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="order-page">
+  <header class="site-header">
+    <div class="container header-grid">
+      <a class="brand" href="index.html" aria-label="Vida Beauty Brow home">
+        <span class="brand__logo" data-content="brand.logo">Vida Beauty Brow</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav id="primary-navigation" class="site-nav" aria-label="Primary">
+        <ul data-navigation>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#reviews">Reviews</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+          <li><a class="cta" href="#checkout">Checkout</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="order-hero">
+      <div class="container">
+        <p class="eyebrow" data-content="order.hero.eyebrow">Online Booking</p>
+        <h1 data-content="order.hero.title">Reserve your Vida Beauty Brow service</h1>
+        <p data-content="order.hero.description">Build your service menu, reserve your preferred time, and submit your appointment request without leaving our site. Questions? Text <a href="tel:+16894448876">(689) 444-8876</a>.</p>
+        <p class="order-hours" data-content="order.hero.hours">Studio hours: Monday – Saturday, 10:30am – 6:00pm (Closed Sunday).</p>
+        <div class="order-tools">
+          <label class="order-tools__search" for="service-search">
+            <span class="sr-only">Search services</span>
+            <input id="service-search" type="search" placeholder="Search brows, waxing, microderm..." autocomplete="off">
+          </label>
+          <div class="order-tools__filters" role="group" aria-label="Filter services" data-list="order.filters">
+            <button class="filter-button is-active" data-filter="all">All</button>
+            <button class="filter-button" data-filter="featured">Featured</button>
+            <button class="filter-button" data-filter="brows">Brows &amp; Lashes</button>
+            <button class="filter-button" data-filter="wax">Waxing</button>
+            <button class="filter-button" data-filter="skin">Skin</button>
+            <button class="filter-button" data-filter="henna">Henna</button>
+            <button class="filter-button" data-filter="pmu">Permanent Makeup</button>
+          </div>
+          <label class="order-tools__sort" for="service-sort">
+            <span class="sr-only">Sort services</span>
+            <select id="service-sort">
+              <option value="default">Recommended</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="price-high">Price: High to Low</option>
+              <option value="duration">Duration</option>
+            </select>
+          </label>
+        </div>
+      </div>
+    </section>
+
+    <section class="service-menu" aria-label="Service menu">
+      <div class="container" data-list="order.serviceMenu">
+        <div class="service-group">
+          <header class="service-group__header">
+            <h2>Featured services</h2>
+            <p>Fan-favorite appointments that showcase our signature blend of artistry, skin expertise, and relaxation.</p>
+          </header>
+          <div class="service-list">
+            <article class="service-item" data-category="featured skin" data-price="110" data-duration="55">
+              <div>
+                <h3>Radiance Microdermabrasion Facial</h3>
+                <p>Crystal-tip exfoliation, nourishing mask, and massage to brighten, smooth, and refine skin.</p>
+                <ul>
+                  <li>55 minutes</li>
+                  <li>Includes calming hydration finish</li>
+                </ul>
+              </div>
+              <div class="service-item__meta">
+                <span class="service-item__price">$110</span>
+                <button class="service-item__add" data-service="Radiance Microdermabrasion Facial">Add</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cart" id="checkout" aria-labelledby="cart-heading">
+      <div class="container">
+        <div class="cart__summary">
+          <h2 id="cart-heading">Your booking</h2>
+          <p class="cart__note" data-content="order.checkout.instructions">Select services to build your appointment request. You can review or remove items before submitting.</p>
+          <p class="cart__note cart__note--payment" data-content="order.checkout.paymentNote" hidden></p>
+          <p class="cart__note cart__note--cms" data-content="order.checkout.cms.note" hidden></p>
+          <ul class="cart__items" aria-live="polite"></ul>
+          <dl class="cart__totals">
+            <div>
+              <dt>Subtotal</dt>
+              <dd id="cart-subtotal">$0</dd>
+            </div>
+            <div>
+              <dt>Estimated duration</dt>
+              <dd id="cart-duration">0 min</dd>
+            </div>
+          </dl>
+          <button class="button" id="start-checkout" type="button" data-content="order.checkout.cta">Proceed to checkout</button>
+          <div class="cart__integrations">
+            <a class="button button--stripe" data-role="stripe-button" target="_blank" rel="noopener" hidden>Pay &amp; reserve with Stripe</a>
+            <a class="button button--ghost" data-role="cms-dashboard" target="_blank" rel="noopener" hidden>Open booking CMS</a>
+          </div>
+          <p class="cart__disclaimer">Requests are reviewed during business hours. We’ll reach out to confirm, secure a card on file, and answer any questions.</p>
+        </div>
+        <form class="cart__form" aria-label="Guest details">
+          <div class="form-field">
+            <label for="guest-name">Full name</label>
+            <input id="guest-name" type="text" name="name" required autocomplete="name" placeholder="Your name">
+          </div>
+          <div class="form-field">
+            <label for="guest-email">Email</label>
+            <input id="guest-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com">
+          </div>
+          <div class="form-field">
+            <label for="guest-phone">Mobile phone</label>
+            <input id="guest-phone" type="tel" name="phone" required autocomplete="tel" placeholder="(689) 444-8876">
+          </div>
+          <div class="form-field">
+            <label for="preferred-date">Preferred date</label>
+            <input id="preferred-date" type="date" name="date" required>
+          </div>
+          <div class="form-field">
+            <label for="preferred-time">Preferred time</label>
+            <input id="preferred-time" type="time" name="time" required>
+          </div>
+          <div class="form-field form-field--textarea">
+            <label for="guest-notes">Notes for your artist</label>
+            <textarea id="guest-notes" name="notes" rows="4" placeholder="Allergies, goals, prior treatments..."></textarea>
+          </div>
+          <button class="button button--secondary" type="submit">Request appointment</button>
+          <p class="form-footnote">Submitting this form sends your request to Vida Beauty Brow. We will confirm details by text or email.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="index.html" data-content="brand.logo">Vida Beauty Brow</a>
+        <p data-content="order.footer.note">Questions about booking? Call <a href="tel:+16894448876">(689) 444-8876</a> or email <a href="mailto:hello@vidabeautybrow.com">hello@vidabeautybrow.com</a>.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul data-footer-navigation>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="#checkout">Your booking</a></li>
+          <li><a href="index.html#contact">Directions</a></li>
+        </ul>
+      </nav>
+      <p class="footer__legal">&copy; <span id="year"></span> Vida Beauty Brow. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="scripts/content.js" defer></script>
+  <script src="scripts/main.js" defer></script>
+  <script src="scripts/order.js" defer></script>
+  <script src="scripts/preview-hook.js" defer></script>
+</body>
+</html>
